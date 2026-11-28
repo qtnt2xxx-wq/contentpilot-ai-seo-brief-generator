@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ContentPilot AI - SEO Content Brief Generator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>ContentPilot AI</h1>
+    <p class="tagline">Generate SEO content briefs in seconds with AI</p>
+  </header>
+  <main>
+    <form id="brief-form">
+      <div class="field">
+        <label for="niche">Niche</label>
+        <input type="text" id="niche" required placeholder="e.g. Health & Fitness">
+      </div>
+      <div class="field">
+        <label for="keyword">Primary Keyword</label>
+        <input type="text" id="keyword" required placeholder="e.g. keto diet for beginners">
+      </div>
+      <div class="field">
+        <label for="audience">Target Audience</label>
+        <input type="text" id="audience" placeholder="e.g. Busy professionals">
+      </div>
+      <div class="field">
+        <label for="goal">Content Goal</label>
+        <select id="goal">
+          <option>Increase organic traffic</option>
+          <option>Build brand authority</option>
+          <option>Generate leads</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tone">Tone of Voice</label>
+        <select id="tone">
+          <option>Professional</option>
+          <option>Friendly</option>
+          <option>Expert</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="wordcount">Target Word Count</label>
+        <input type="number" id="wordcount" value="1500" min="300" max="5000">
+      </div>
+      <button type="submit">Generate Brief</button>
+    </form>
+    <div id="output" class="hidden">
+      <h2>Your Content Brief</h2>
+      <div id="brief"></div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 ContentPilot AI - AI-powered content strategy</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
